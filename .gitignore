@@ -3,3 +3,13 @@ playtest_*.png
 .DS_Store
 Thumbs.db
 dist/
+
+tools/_chunks/
+tools/_out/
+tools/_cache/
+tools/_tmp*
+tools/_translate*
+tools/_queue*
+tools/_extract*
+tools/_unique*
+tools/_part*
