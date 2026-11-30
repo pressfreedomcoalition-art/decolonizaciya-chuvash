@@ -1,0 +1,12 @@
+﻿l_russian:
+ ST: "-мӗш"
+ ND: "-мӗш"
+ RD: "-мӗш"
+ TH: "-мӗш"
+ WAR_NAME: "$ORDER$$FIRST$–$SECOND$ вӑрҫи"
+ CIVIL_WAR_NAME: "$ORDER$$SECOND$ граждан вӑрҫи"
+ WAR_TAKE_CORE_NAME: "$ORDER$$FIRST$ $STATE$ регионне тавӑрмалли вӑрҫӑ"
+ WAR_TAKE_CLAIM_NAME: "$ORDER$$FIRST$ $STATE$ регионне ярса илес агресси"
+ WAR_NAME_ITA_ETH: "Итали Эфиопи хирӗҫ вӑрҫи"
+ INDEPENDENCE_WAR_NAME: "$ORDER$$FIRST$ ирӗклӗхшӗн вӑрҫӑ"
+ create_puppet_wargoal_usa: "§HМарионетка (фокус)§! вӑрҫӑ тӗллевне §Y[ROOT.GetNameDef]§! держава илнӗ!"

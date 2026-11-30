@@ -61,3 +61,9 @@ copyOut("DEC_loading_tips_l_russian.yml", "zzz_CV_DEC_loading_tips_l_russian.yml
 copyOut("DEC_frontend_l_russian.yml", "zzz_CV_DEC_frontend_l_russian.yml");
 copyOut("DEC_states_l_russian.yml", "zzz_CV_DEC_states_l_russian.yml");
 copyOut("zzz_DEC_kcc_circassia_l_russian.yml", "zzz_CV_DEC_kcc_circassia_l_russian.yml");
+copyOut("hoi4_trade_l_russian.yml", "zzz_CV_hoi4_trade_l_russian.yml");
+copyOut("hoi4_navy_l_russian.yml", "zzz_CV_hoi4_navy_l_russian.yml");
+copyOut("hoi4_country_l_russian.yml", "zzz_CV_hoi4_country_l_russian.yml");
+copyOut("hoi4_waroverview_l_russian.yml", "zzz_CV_hoi4_waroverview_l_russian.yml");
+copyOut("hoi4_war_l_russian.yml", "zzz_CV_hoi4_war_l_russian.yml");
+copyOut("hoi4_loading_tips_l_russian.yml", "zzz_CV_hoi4_loading_tips_l_russian.yml");
