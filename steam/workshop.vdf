@@ -1,0 +1,10 @@
+"workshopitem"
+{
+	"appid"		"394360"
+	"contentfolder"		"C:\\git\\decolonizaciya-chuvash"
+	"previewfile"		""
+	"visibility"		"2"
+	"title"		"Chuvash Localisation (Чӑваш)"
+	"description"		"Чувашская локализация HOI4. С модом Decolonizaciya / WW3 Chechen War — локализует и его; без него работает соло на ваниль. Soft dependency: жёстко не требует родительский мод. Язык в лаунчере: Russian."
+	"publishedfileid"		""
+}

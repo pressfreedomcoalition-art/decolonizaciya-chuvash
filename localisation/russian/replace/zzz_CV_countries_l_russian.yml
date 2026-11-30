@@ -1,0 +1,23 @@
+﻿l_russian:
+ # Chuvashia / related cosmetic names (work with or without DEC)
+ CHU: "Чӑваш Ен"
+ CHU_DEF: "Чӑваш Ен"
+ CHU_ADJ: "чӑваш"
+ CHU_democratic: "Чӑваш Республики"
+ CHU_democratic_DEF: "Чӑваш Республики"
+ CHU_democratic_ADJ: "чӑваш"
+ CHU_communism: "Чӑваш Совечӗ"
+ CHU_communism_DEF: "Чӑваш Совечӗ"
+ CHU_communism_ADJ: "чӑваш"
+ CHU_fascism: "Чӑваш Ен"
+ CHU_fascism_DEF: "Чӑваш Ен"
+ CHU_fascism_ADJ: "чӑваш"
+ CHU_neutrality: "Чӑваш Ен"
+ CHU_neutrality_DEF: "Чӑваш Ен"
+ CHU_neutrality_ADJ: "чӑваш"
+ CHU_nationalist: "Чӑваш Ен"
+ CHU_nationalist_DEF: "Чӑваш Ен"
+ CHU_nationalist_ADJ: "чӑваш"
+ # Victory point / state seeds (MD / DEC ids when present)
+ STATE_1135: "Чӑваш Ен"
+ VICTORY_POINTS_1135: "Шупашкар"

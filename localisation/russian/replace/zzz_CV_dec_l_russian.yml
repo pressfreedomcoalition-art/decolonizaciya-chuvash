@@ -1,0 +1,15 @@
+﻿l_russian:
+ # DEC overlay — applied when parent mod keys exist; harmless alone
+ DEC_CHU_STATE_SHUPASHKAR: "Шупашкар"
+ DEC_CHU_VP_SHUPASHKAR: "Шупашкар"
+ DEC_CHU_lang_shupashkar: "Шупашкар"
+ DEC_CHU_lang_shupashkar_desc: "Тӗп хулана чӑваш ятне — Шупашкар — тавӑрӑр."
+ DEC_CHU_lang_shupashkar_tt: "Шупашкара чӑваш ятне ларт."
+ DEC_SEP_REGION_CHU: "Чӑваш Ен"
+ DEC_VOL_chuvash_uprising: "Чӑваш пӑлхавӗ"
+ DEC_VOL_chuvash_uprising_desc: "Тутарстан хыҫҫӑн. Малалла — Эрзяпа Мари Эл пӗрле."
+ DEC_COA_bc_CHU: "Блокчейн-патшалӑх: Чӑваш Ен"
+ DEC_COA_drone_CHU: "Дрон ҫарӗ ту: Чӑваш Ен"
+ DEC_CHU_ccad: "Харпӑр Чӑваш Дрон Ҫарӗ"
+ VERSION_MD: "Чӑваш локализаци · DEC"
+ VERSION_MD_LOADING: "Верси: чӑваш локализаци"
