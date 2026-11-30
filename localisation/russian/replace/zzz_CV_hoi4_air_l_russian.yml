@@ -84,7 +84,7 @@
  AIRBASE_AIRPLANES_KNOWN: "Вырнаҫтарӑш: $VALUE|H$/$CAPACITY|H$ пӗрчӗ самолёт"
  ROCKETBASE_ROCKETS_KNOWN: "Вырнаҫтарӑш: $VALUE|H$/$CAPACITY|H$ пӗрчӗ ракета"
  AIRBASE_CAPACITY_LIMITED_BY_DAMAGE: "§RВырнаҫтарӑша сиен чакать!§!"
- AIRBASE_AIRPLANES_ESTIMATED: "$BASE|H$ регионри §Hавиабаза§!: примерно $VALUE|H$ самолёт"
+ AIRBASE_AIRPLANES_ESTIMATED: "$BASE|H$ регионри §Hавиабаза§!: ҫывӑхах $VALUE|H$ самолёт"
  AIRWING_SPLIT: "Суйланӑ авиаушкӑнсене иккӗ пайла"
  AIRWING_SPLIT_BASE: "Авиаушкӑна пайла"
  AIRWING_CREATE_EMPTY: "§RПушӑ авиаушкӑн тума ҫук!§!"
